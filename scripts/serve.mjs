@@ -29,7 +29,10 @@ const env = {
       const path = new URL(request.url).pathname;
       const bytes = await readFile(join(project, path.slice(1)));
       return new Response(request.method === 'HEAD' ? null : bytes, {
-        headers: { 'Content-Type': path.endsWith('.glb') ? 'model/gltf-binary' : 'text/javascript; charset=utf-8' },
+        headers: {
+          'Content-Type': path.endsWith('.gz') ? 'application/gzip' : 'text/javascript; charset=utf-8',
+          'Content-Length': String(bytes.byteLength),
+        },
       });
     },
   },

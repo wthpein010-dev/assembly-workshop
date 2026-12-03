@@ -76,7 +76,7 @@
   z-index: -2;
   inset: 0 0 0 30%;
   content: "";
-  background: url("./assets/shop.webp") center right / cover no-repeat;
+  background: url("./assets/shop-banner.webp") center right / cover no-repeat;
 }
 
 .shop-banner:has(.shop-banner-art)::before { content: none; }

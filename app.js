@@ -2,7 +2,7 @@ import { escapeHtml as esc, loadSave, persistSave, normalizeSave, initialState, 
 import { apiOrigin, makeCloud } from './cloud.js?v=avatar1';
 import { makeSocial } from './social-client.js';
 import { normalizeAvatar, PRESET_AVATARS, PHOTO_OUTPUT_SIZE } from './avatar-catalog.js?v=pc1';
-import { loadedSection, loadSection, sectionForView, sectionReady } from './route-assets.js?v=pc1';
+import { loadedSection, loadSection, sectionForView, sectionReady } from './route-assets.js?v=compact1';
 import { stopPageMotion, switchPage } from './route-motion.js';
 import { HAIR_STYLES, portraitLayers } from './character-appearance.js';
 import { activitiesPage, bindActivities, recordPractice } from './activities.js';

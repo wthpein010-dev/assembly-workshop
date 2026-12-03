@@ -198,14 +198,14 @@ progress::-webkit-progress-bar { background: var(--line); }
 .preview-portrait > div span { color: #c3d1dd; }
 .portrait {
   background-color: #829aaa;
-  background-image: url("./assets/avatars.webp?v=ca1");
   border-color: #91a6b6;
 }
 .portrait-preset {
   background-image: url("./assets/avatar-studio-atlas.webp");
   background-size: 400% 400%;
+  background-position: var(--portrait-x, 0%) var(--portrait-y, 0%);
 }
-.portrait-photo { filter: none; }
+.portrait-photo { background: #263542 url("./assets/character-faces.webp") 0 0 / 400% 400%; }
 .portrait-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .portrait.large { box-shadow: 0 12px 26px #1524383d; }
 .portrait.large:is(.portrait-preset, .portrait-photo) { aspect-ratio: 1; }
@@ -409,7 +409,6 @@ progress::-webkit-progress-bar { background: var(--line); }
 
 .shop-page { --shop-stock: #e5eaeb; --shop-surface: var(--panel); --shop-border: var(--line); --shop-hero: var(--steel); }
 .shop-banner { border-color: var(--line); border-inline-start: 3px solid var(--work-orange); }
-.shop-banner::before { background-image: url("./assets/shop.webp?v=ca1"); }
 .shop-banner::after { background: linear-gradient(90deg, #112439f0 4%, #1124399a 47%, #11243930 72%); }
 .shop-toolbar { background: var(--panel); }
 .shop-categories button { border-radius: .3rem; background: var(--panel); }

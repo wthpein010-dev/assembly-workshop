@@ -1,4 +1,4 @@
-const version = 'pc1';
+const version = 'compact1';
 const styles = [
   'training.css', 'community.css', 'community-play.css', 'online-play.css',
   'factory-page.css', 'factory-workbenches.css', 'factory-recovery.css', 'shop.css',

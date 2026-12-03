@@ -29,7 +29,7 @@ const staticFiles = Object.fromEntries(await Promise.all(entries.map(async file 
 })));
 // Large scene data and the unchanged Three.js package are served by the public static mirror.
 const external = [
-  '/assets/factory.glb', '/assets/worker-hero.glb', '/assets/worker-hero-female.glb',
+  '/assets/factory.glb.gz', '/assets/worker-hero.glb.gz', '/assets/worker-hero-female.glb.gz',
   '/vendor/three/three.core.min.js', '/vendor/three/three.module.min.js',
   '/vendor/three/addons/loaders/GLTFLoader.js', '/vendor/three/addons/utils/BufferGeometryUtils.js',
 ];

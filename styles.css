@@ -149,10 +149,6 @@ img { display: block; max-width: 100%; }
 .portrait {
   display: inline-block; flex: none; width: 37px; height: 37px; border-radius: 5px; border: 1px solid #819182; overflow: hidden;
   background-color: #354038;
-  background-image: url("./assets/avatars.webp");
-  background-size: 400% 200%;
-  background-position: var(--portrait-x, 0%) var(--portrait-y, 0%);
-  filter: var(--portrait-tone, none);
 }
 .portrait-medium { width: 83px; height: 83px; }
 .creator, .hall, .account-page, .online-page, .page-main > .community {

@@ -2,7 +2,7 @@ import { mountFactoryWorkbench } from './factory-workbenches.js?v=pc1';
 import { installRecoveryPart, normalizeRecovery, RECOVERY_PARTS, RECOVERY_RECIPES } from './factory-recovery.js';
 import { recoveryAssembly, recoveryCatalog, recoveryEventText, recoveryPhaseLabel, recoveryRecipeFor } from './factory-recovery-ui.js';
 import { factorySocialMarkup, bindFactorySocial } from './factory-social.js';
-import { loadFactoryAssets } from './factory-assets.js';
+import { loadFactoryAssets } from './factory-assets.js?v=compact1';
 
 const zones = [
   { id: 'entrance', label: '车间入口', blurb: '沿车间主通道前进，进入各个作业区。' },
@@ -544,7 +544,7 @@ export function bindFactoryPage(root, ctx) {
     const resources = loadFactoryAssets(workerProfile, controller.signal, updateProgress);
     resources.catch(() => {});
     try {
-      const { createFactoryScene } = await import('./factory-view.js?v=pc1');
+      const { createFactoryScene } = await import('./factory-view.js?v=compact1');
       if (!active()) return;
       scene = createFactoryScene(canvas, {
         recovery: recoveryProgress,

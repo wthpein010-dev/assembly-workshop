@@ -17,7 +17,7 @@ function model(ctx) {
   return { state, community, guest: !state.profile, section: Object.hasOwn(sections, requested) ? requested : 'exchange' };
 }
 
-function image(ctx, id, { alt = '', loading = 'lazy', fallback = 'shop', className = '', priority = 'auto' } = {}) {
+function image(ctx, id, { alt = '', loading = 'lazy', fallback = 'shop-banner', className = '', priority = 'auto' } = {}) {
   const e = ctx.escape;
   return `<img${className ? ` class="${className}"` : ''} src="${e(ctx.asset(id || fallback))}" data-shop-fallback="${e(ctx.asset(fallback))}" alt="${e(alt)}" loading="${loading}" decoding="async" fetchpriority="${priority}">`;
 }
@@ -36,7 +36,7 @@ function productCard(item, ctx, { state, community, guest }, gifting = false) {
   const e = ctx.escape;
   const redeemed = !gifting && isShopRedeemed(community, item.id);
   const badge = redeemed ? '已兑换' : item.kind === 'physical' ? '实物演示' : '';
-  const images = image(ctx, item.asset, { alt: item.name, fallback: gifting ? 'gift' : 'shop', priority: 'low' });
+  const images = image(ctx, item.asset, { alt: item.name, fallback: gifting ? 'gift' : 'shop-banner', priority: 'low' });
   return `<article class="shop-card">
     ${productButton(item, gifting, `${images}${badge ? `<span class="shop-card-state">${badge}</span>` : ''}`, 'shop-card-media')}
     <div class="shop-card-body">
